@@ -8,8 +8,9 @@ class Settings:
     TAVILY_API_KEY = os.getenv("TAVILY_API_KEY")
 
     ALLOWED_MODEL_NAMES =[
-        "llama3-70b-8192",
-        "llama-3.3-70b-versatile"
+        "openai/gpt-oss-120b",
+        "openai/gpt-oss-20b",
+        "qwen/qwen3.8-27b"
     ]
 
 settings=Settings()
