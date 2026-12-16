@@ -31,12 +31,11 @@ MULTI-AI-AGENT-PROJECT-RIKITHA/
 ├── requirements.txt     # Python dependencies
 └── setup.py             # Package setup
 
-
 ## Local Setup
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/MaramRikithasree/MULTI-AI-AGENT-PROJECT-RIKITHA.git](https://github.com/MaramRikithasree/MULTI-AI-AGENT-PROJECT-RIKITHA.git)
+   git clone https://github.com/MaramRikithasree/MULTI-AI-AGENT-PROJECT-RIKITHA.git
    cd MULTI-AI-AGENT-PROJECT-RIKITHA
    ```
 
@@ -57,14 +56,14 @@ MULTI-AI-AGENT-PROJECT-RIKITHA/
    python -m app.main
    ```
    - **Streamlit UI:** `http://localhost:8501`
-   - **FastAPI Swagger Docs:** `http://127.0.0.1:9999/docs`
+   - **FastAPI Swagger Docs:** `[http://127.0.0.1:9999/docs](http://127.0.0.1:9999/docs)`
 
 ## API Usage
 
-You can test the backend `/chat` endpoint directly via Swagger UI (`http://127.0.0.1:9999/docs`) or `curl`:
+You can test the backend `/chat` endpoint directly via Swagger UI (`[http://127.0.0.1:9999/docs](http://127.0.0.1:9999/docs)`) or `curl`:
 
 ```bash
-curl -X POST "[http://127.0.0.1:9999/chat](http://127.0.0.1:9999/chat)" \
+curl -X POST "http://127.0.0.1:9999/chat" \
   -H "Content-Type: application/json" \
   -d '{
     "model_name": "openai/gpt-oss-120b",
@@ -73,3 +72,4 @@ curl -X POST "[http://127.0.0.1:9999/chat](http://127.0.0.1:9999/chat)" \
     "allow_search": true
   }'
 ```
+
