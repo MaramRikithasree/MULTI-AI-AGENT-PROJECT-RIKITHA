@@ -30,3 +30,46 @@ MULTI-AI-AGENT-PROJECT-RIKITHA/
 ├── Jenkinsfile          # CI/CD pipeline definition
 ├── requirements.txt     # Python dependencies
 └── setup.py             # Package setup
+
+
+## Local Setup
+
+1. **Clone the repository:**
+   ```bash
+   git clone [https://github.com/MaramRikithasree/MULTI-AI-AGENT-PROJECT-RIKITHA.git](https://github.com/MaramRikithasree/MULTI-AI-AGENT-PROJECT-RIKITHA.git)
+   cd MULTI-AI-AGENT-PROJECT-RIKITHA
+   ```
+
+2. **Install dependencies:**
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+3. **Configure environment variables:**
+   Create a `.env` file in the root directory and add your API keys:
+   ```env
+   GROQ_API_KEY=your_groq_api_key_here
+   TAVILY_API_KEY=your_tavily_api_key_here
+   ```
+
+4. **Run the application:**
+   ```bash
+   python -m app.main
+   ```
+   - **Streamlit UI:** `http://localhost:8501`
+   - **FastAPI Swagger Docs:** `http://127.0.0.1:9999/docs`
+
+## API Usage
+
+You can test the backend `/chat` endpoint directly via Swagger UI (`http://127.0.0.1:9999/docs`) or `curl`:
+
+```bash
+curl -X POST "[http://127.0.0.1:9999/chat](http://127.0.0.1:9999/chat)" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "model_name": "openai/gpt-oss-120b",
+    "system_prompt": "You are a helpful AI research assistant",
+    "messages": ["Explain multi-agent AI systems in 3 bullet points"],
+    "allow_search": true
+  }'
+```
