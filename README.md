@@ -30,7 +30,7 @@ MULTI-AI-AGENT-PROJECT-RIKITHA/
 ├── Jenkinsfile          # CI/CD pipeline definition
 ├── requirements.txt     # Python dependencies
 └── setup.py             # Package setup
-
+```
 ## Local Setup
 
 1. **Clone the repository:**
